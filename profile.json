@@ -21,7 +21,8 @@
     "about",
     "stack",
     "projects",
-    "buttons"
+    "buttons",
+    "socials"
   ],
   "hero": {
     "greeting": "Hi, I'm",
