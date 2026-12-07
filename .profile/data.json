@@ -1,17 +1,17 @@
 {
- "key": "4b417175",
- "stars": 27,
- "contributions": 74,
- "repos": 8,
+ "key": "2bb2dcb4",
+ "stars": 28,
+ "contributions": 76,
+ "repos": 9,
  "followers": 3,
  "languages": [
   [
-   "Java",
-   94286
+   "Python",
+   96845
   ],
   [
-   "Python",
-   94154
+   "Java",
+   94286
   ],
   [
    "TypeScript",
@@ -104,7 +104,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 6,
     "day": 7,
     "today": true
    },
@@ -185,6 +185,24 @@
    "stars": 2,
    "language": "Python",
    "topics": []
+  },
+  {
+   "name": "forgejo-cli-skill",
+   "url": "https://github.com/erruqie/forgejo-cli-skill",
+   "text": "Agent Skill: drive Forgejo with the fj CLI safely (Claude Code, Codex, OpenCode). Install: npx skills add erruqie/forgejo-cli-skill",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "codeberg",
+    "codex",
+    "forgejo",
+    "opencode"
+   ]
   },
   {
    "name": "bank131-sdk",
